@@ -13,6 +13,7 @@ HTTP は **Event Router（Hono）** から入り、MCP のツールも同じユ�
 </picture>
 
 現状の構成図と、これから足す案の表は [`docs/architecture/`](docs/architecture/README.md) にあります。
+承認つきの内製 Bot（`/naisei`）は [`docs/naisei-bot.md`](docs/naisei-bot.md) にまとめています。
 
 ## 全体の流れ
 

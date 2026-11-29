@@ -13,6 +13,10 @@
     {
       "extends": "DurableObject",
       "members": ["*"]
+    },
+    {
+      "extends": "Agent",
+      "members": ["*"]
     }
   ],
   "health": {
